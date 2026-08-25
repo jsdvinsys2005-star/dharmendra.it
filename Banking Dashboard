@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title> banking dashboard</title>
+
+<style>
+h1{
+	background: skyblue;
+	text-align:center;
+	font-family:Algerian;
+	color:white;
+	padding:30px;
+}
+h2{
+	background:skyblue;
+	text-align:left;
+	font-family:Algerian;
+	color:white;
+}
+p{
+	text-align:left;
+	font-family:Bookman Old Style;
+}
+button{
+	background:gray;
+	text-align:left;
+	font-family:Arial;
+	color:white;
+	border:10px;
+}
+</style>
+</head> 
+
+<body>
+        <h1>Banking Dashboard</h1>
+        <h2>Account balance</h2>
+	<p>Account balance : $50000</p>
+        <h2>transaction</h2>
+	<button>deposite</button>
+	<button>withdraw</button>
+        <h2>Transfer Money UI</h2>
+	<input type="text" placeholder="account number">
+	<input type="number" placeholder="Amount">
+	<button>transfer</button>
+        <h2>profile</h2>
+	<p>Name:-Dharmendra Parmar</p>
+	<p>Account types:-Bussines Account</p>
+</body>
+</html>
+
+
